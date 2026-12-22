@@ -1,0 +1,264 @@
+@import "tailwindcss";
+@source "./main.tsx";
+body {
+  background: #fafafd;
+  color: #19182c;
+  font:
+    16px/1.5 "Segoe UI",
+    sans-serif;
+}
+header {
+  background: white;
+  border-bottom: 1px solid #e8e6f0;
+}
+main,
+nav {
+  width: min(1140px, 92%);
+  margin: auto;
+}
+nav {
+  height: 76px;
+}
+main {
+  padding: 30px 0 70px;
+}
+button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 9px;
+  background: #693de1;
+  color: white;
+  font-weight: 600;
+  font-size: 15px;
+  padding: 11px 19px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+button:hover {
+  filter: brightness(0.91);
+}
+button:disabled {
+  opacity: 0.65;
+}
+.brand,
+.back {
+  background: none;
+  color: inherit;
+  padding: 0;
+  font-size: 24px;
+  letter-spacing: -1px;
+  font-weight: 750;
+}
+.plain {
+  background: white;
+  color: #39344c;
+  border: 1px solid #dcd9e7;
+  padding: 9px 15px;
+}
+.back {
+  font-size: 15px;
+  letter-spacing: 0;
+  margin-bottom: 22px;
+  color: #6337d6;
+}
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(110deg, #f1edff, #e4dafe);
+  border-radius: 24px;
+  padding: 10px 5%;
+  min-height: 265px;
+}
+.hero img {
+  width: 39%;
+}
+strong {
+  color: #6840ca;
+  letter-spacing: 2px;
+  font-size: 12px;
+}
+h1 {
+  font-size: clamp(33px, 4vw, 57px);
+  font-weight: 750;
+  letter-spacing: -0.05em;
+  line-height: 1.14;
+  margin: 11px 0 15px;
+}
+em {
+  font-style: normal;
+  color: #693de1;
+}
+p {
+  color: #676779;
+}
+.hero p {
+  font-size: 18px;
+  color: #514d66;
+}
+.toolbar {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  margin: 34px 0 21px;
+  flex-wrap: wrap;
+}
+h2 {
+  font-size: 27px;
+  font-weight: 700;
+  letter-spacing: -0.8px;
+  margin-right: auto;
+}
+small {
+  font-size: 15px;
+  background: #ede7ff;
+  color: #6134cd;
+  border-radius: 20px;
+  padding: 4px 10px;
+  vertical-align: middle;
+}
+input,
+textarea,
+select,
+.search {
+  background: white;
+  border: 1px solid #dedde7;
+  border-radius: 10px;
+  padding: 11px 14px;
+  font:
+    15px "Segoe UI",
+    sans-serif;
+}
+.search {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #757184;
+  padding: 0 14px;
+}
+.search input {
+  border: none;
+  padding-left: 0;
+  color: #222;
+}
+article,
+form,
+.panel {
+  background: white;
+  border: 1px solid #e3e2eb;
+  border-radius: 18px;
+  padding: 25px;
+  box-shadow: 0 3px 8px #28204b05;
+  overflow-wrap: anywhere;
+}
+article {
+  display: flex;
+  flex-direction: column;
+}
+i {
+  padding: 12px;
+  border-radius: 13px;
+  background: #eee7ff;
+  color: #7443ea;
+}
+article:nth-child(3n + 2) i {
+  background: #e3efff;
+  color: #246deb;
+}
+article:nth-child(3n) i {
+  background: #fff3ce;
+  color: #a26800;
+}
+b {
+  font-size: 13px;
+  color: #09714c;
+  background: #e5faef;
+  border-radius: 20px;
+  padding: 4px 11px;
+  text-transform: capitalize;
+}
+b:before {
+  content: "●";
+  margin-right: 6px;
+  font-size: 11px;
+}
+h3 {
+  font-weight: 700;
+  font-size: 22px;
+  letter-spacing: -0.55px;
+  margin: 17px 0 3px;
+}
+article p,
+.panel p {
+  margin-bottom: 19px;
+  font-size: 15px;
+}
+span {
+  background: #f3f3f8;
+  border-radius: 7px;
+  padding: 5px 10px;
+  font-size: 13px;
+  color: #49465b;
+  font-weight: 500;
+}
+footer {
+  margin-top: auto;
+  padding-top: 24px;
+  display: flex;
+  gap: 10px;
+}
+footer button {
+  flex: auto;
+}
+form,
+.panel {
+  max-width: 620px;
+  margin: auto;
+  padding: 5%;
+}
+form h2,
+.panel h3 {
+  margin-bottom: 14px;
+}
+form label {
+  display: block;
+  font-weight: 600;
+  margin: 18px 0;
+}
+form :is(input, textarea, select, button) {
+  display: block;
+  width: 100%;
+  margin-top: 6px;
+}
+@media (max-width: 760px) {
+  .hero {
+    padding: 28px;
+    flex-direction: column;
+  }
+  .hero img {
+    width: 200px;
+    margin-top: 12px;
+  }
+  .hero p {
+    font-size: 16px;
+  }
+  .toolbar h2,
+  .search,
+  .toolbar select {
+    width: 100%;
+  }
+  .search input {
+    width: 90%;
+  }
+  .brand {
+    font-size: 20px;
+  }
+  .plain {
+    font-size: 14px;
+  }
+  form,
+  .panel {
+    padding: 20px;
+  }
+}
